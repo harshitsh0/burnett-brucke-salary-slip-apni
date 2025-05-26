@@ -1,0 +1,74 @@
+.emp_summary_tbl td {
+  padding: 10px 40px;
+}
+.emp_summary_tbl th {
+  padding: 10px 40px;
+}
+.earning_amt_tbl td {
+  padding: 10px 80px 10px 5px;
+}
+.earning_amt_tbl th {
+  padding: 10px 30px 10px 5px;
+}
+.vl {
+  border-left: 4px solid rgb(119, 140, 215);
+  height: 65px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+  margin-right: 10px;
+}
+.salaryStyle {
+  background-color: #8eabd094;
+  border-top-right-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+.Bank_Ac_tbl td {
+  padding: 0px 35px 0px 34px;
+}
+.Gross_ern_tbl th:nth-child(1) {
+  padding: 0px 45px 0px 5px;
+}
+.Gross_ern_tbl th:nth-child(2) {
+  padding: 0px 89px 5px ;
+}
+.emp_net_slry {
+  padding: 20px 30px;
+  background-color: #a9c2e65b;
+}
+.hrTag{
+  background-color: #0D3C79;
+  width: 370px;
+  height: 1px;
+  margin-left: 70px;
+  margin-top: 10px;
+}
+.hrTaga{
+  background-color: #0D3C79;
+  width: 320px;
+  height: 1px;
+  margin-left: 100px;
+  margin-top: 10px;
+}
+@media print {
+  .salaryStyle {
+    -webkit-print-color-adjust: exact;
+  }
+  .emp_net_slry {
+    -webkit-print-color-adjust: exact;
+  }
+  .hrTag{
+    -webkit-print-color-adjust: exact;
+  }
+}
+@media only screen and (min-width: 1300px) {
+  .Bank_Ac_tbl td {
+    padding: 0px 55px 0px 44px;
+  }
+  .Gross_ern_tbl th:nth-child(1) {
+    padding: 0px 45px 0px 5px;
+  }
+  .Gross_ern_tbl th:nth-child(2) {
+    padding: 0px 89px 5px ;
+  
+  }
+}
