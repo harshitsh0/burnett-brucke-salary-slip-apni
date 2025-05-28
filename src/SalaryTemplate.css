@@ -39,15 +39,17 @@
   background-color: #0D3C79;
   width: 370px;
   height: 1px;
-  margin-left: 45px;
+  margin-left: 15px;
   margin-top: 10px;
+  margin-bottom: 5px;
 }
 .hrTaga{
   background-color: #0D3C79;
   width: 320px;
   height: 1px;
-  margin-left: 65px;
-  margin-top: 10px;
+  margin-left: 40px;
+  margin-top: 97px;
+  margin-bottom: 5px;
 }
 @media print {
   .salaryStyle {

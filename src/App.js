@@ -159,7 +159,7 @@ function App() {
                     </tbody>
                 </table>
                 </div>
-                <hr className="hrTag" />  
+                <hr className="hrTag" style={{height:"2px"}}  />  
                 {/* <div style={{ paddingBottom: '10px' }}>
                     <table className="Gross_ern_tbl">
                     <tbody>
@@ -202,7 +202,7 @@ function App() {
                     </tbody>
                     </table>
                 </div>
-                <hr className="hrTaga" style={{ marginTop: '96px' }} />
+                <hr className="hrTaga" style={{height:"2px"}} />
                 <div style={{ display:'flex', justifyContent:'center'}}>
                     <table>
                     <tbody>
