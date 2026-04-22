@@ -1,5 +1,5 @@
 import { useRef } from "react"
-import imgLogo from "./logo/image (1).png"
+import imgLogo from "./logo/burnettbrucke_logo.jpg"
 import './App.css';
 import "./SalaryTemplate.css"
 import html2canvas from 'html2canvas';
@@ -43,7 +43,7 @@ function App() {
                 </div>
                 <div className="cmp_name col-lg-8 col-sm-8 col-md-8">
                 <div>
-                    <h2>BridgeFix Technology Pvt. Ltd.</h2>
+                    <h2 style={{marginLeft:"60px"}}>Burnett Brücke Pvt. Ltd.</h2>
                     <p style={{ width: 'fit-content', textAlign: 'center' }}>
                     <span style={{ textAlign: 'center', fontSize: '18px', marginLeft: '30px' }}>
                     389-390 PU4 Scheme no.54, opposite Retina Hospital,<br />Vijay Nagar, Indore, Madhya Pradesh 452001
